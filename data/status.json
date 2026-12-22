@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-21T19:29",
+  "built": "2026-12-22T02:30",
   "place": "Grand Rapids",
   "utc_offset_seconds": -18000,
   "sources": {
@@ -8,26 +8,27 @@
     "alerts": "ok"
   },
   "today": {
-    "date": "2026-12-21",
-    "hi": 42,
-    "lo": 31,
+    "date": "2026-12-22",
+    "hi": 52,
+    "lo": 33,
     "alerts": [],
-    "aqi_max": 55,
+    "aqi_max": 58,
     "wear": [
       "Winter coat, hat, gloves",
+      "Windproof outer layer",
       "Long pants, closed shoes"
     ],
     "fit": []
   },
   "tomorrow": {
-    "date": "2026-12-22",
-    "hi": 51,
-    "lo": 33,
+    "date": "2026-12-23",
+    "hi": 57,
+    "lo": 45,
     "alerts": [],
-    "aqi_max": 58,
+    "aqi_max": 54,
     "wear": [
       "Warm jacket",
-      "Windproof outer layer",
+      "Hooded rain jacket, no umbrella",
       "Long pants, closed shoes"
     ],
     "fit": []

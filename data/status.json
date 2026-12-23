@@ -1,5 +1,5 @@
 {
-  "built": "2026-12-23T03:49",
+  "built": "2026-12-23T11:34",
   "place": "Grand Rapids",
   "utc_offset_seconds": -18000,
   "sources": {
@@ -9,8 +9,8 @@
   },
   "today": {
     "date": "2026-12-23",
-    "hi": 55,
-    "lo": 48,
+    "hi": 54,
+    "lo": 47,
     "alerts": [
       "Wind Advisory"
     ],
@@ -26,21 +26,20 @@
   },
   "tomorrow": {
     "date": "2026-12-24",
-    "hi": 50,
-    "lo": 22,
+    "hi": 48,
+    "lo": 20,
     "alerts": [
-      "Wind Advisory",
-      "Winter Storm Watch"
+      "Winter Storm Watch",
+      "Wind Advisory"
     ],
     "aqi_max": 28,
     "wear": [
-      "Heaviest coat, hat, gloves, scarf",
-      "Snow boots",
+      "Winter coat, hat, gloves",
       "Windproof outer layer",
+      "Heaviest coat tonight",
       "Long pants, closed shoes"
     ],
     "fit": [
-      "dropped timing reason",
       "dropped wind reason"
     ]
   }
